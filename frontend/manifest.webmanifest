@@ -1,0 +1,18 @@
+{
+  "name": "Absensi Satpam PTPN",
+  "short_name": "Absensi Satpam",
+  "description": "Aplikasi absensi Satuan Pengamanan PT Perkebunan Nusantara",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2a44",
+  "theme_color": "#0f2a44",
+  "lang": "id",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
